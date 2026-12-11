@@ -9,6 +9,8 @@
 # components x i y amb sqrt(x * x + y * y).
 # Entrada: x = 3.0, y = 4.0. Sortida esperada: 5.0.
 # Cas límit: x = 0.0, y = 0.0 ha de donar 0.0.
+#primer exercici
+
 x = 3.0
 y = 4.0
 # TODO: escriu les importacions i els càlculs.
@@ -22,7 +24,7 @@ import math as matematiques
 # [263.15, 273.15, 298.15] i [0.0, 3.3, 5.0].
 # Amb una llista buida, el resultat corresponent ha de ser [].
 temperatures = [-10.0, 0.0, 25.0]
-tensions_mv = [0, 3300, 5000]
+tensions_mv = [0, 330, 500]
 # TODO: obtén i mostra dues llistes amb les conversions.
 
 # Exercici 3 - Intermedi. Resum d'una xarxa de sensors
