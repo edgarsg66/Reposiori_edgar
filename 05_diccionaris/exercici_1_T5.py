@@ -25,7 +25,7 @@ for clau, valor in estudiant.items():
   print(f"{clau}: {valor}")
 
 # Exercici 6: Comptar paraules
-paraules = ["sol", "lluna", "sol", "estrella", "lluna", "sol"]
+paraules = ["sol", "lluna", "sol", "estrella", "lluna", "sol", "Asteroide"]
 recompte = {}
 for paraula in paraules:
   if paraula in recompte:

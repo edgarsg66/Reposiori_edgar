@@ -1,12 +1,12 @@
 # 1️⃣ Crea una tupla amb els noms de 5 ciutats i mostra la segona i la penúltima ciutat.
-ciutats = ("Granada", "Barcelona", "San Sebastian", "Sevilla", "Granollers, Castellar, Sabadell")
+ciutats = ("Granada", "Barcelona", "San Sebastian", "Sevilla", "Granollers", "Castellar", "Sabadell", "Albacete","Canovelles")
 print("Segona ciutat:", ciutats[1])
 print("Penúltima ciutat:", ciutats[-2])
 print("Antipenultima ciutat:", ciutats[-3])
 
 
 # 2️⃣ Donada una tupla amb números enters, compta quantes vegades apareix el número 3 a la tupla.
-numeros = (3, 3, 5, 3, 3, 3, 9, 10, 2, 3, 3, 3)
+numeros = (3, 3, 5, 3, 3, 3, 9, 10, 2, 3, 4, 3)
 recompte = numeros.count(3)
 print("El número 3 apareix", recompte, "vegades")
 
